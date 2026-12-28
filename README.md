@@ -1,9 +1,9 @@
-# Hi, I'm Murat 👋
+# Future projects in the queue 🔭
 
 I build open-source AI systems that work together like a small research lab: several AI models debate, check each
 other's claims against real evidence, and build and test what they agree on. Everything new here is **MIT licensed**.
 
-## 🔭 Coming next: projects in the queue
+## Coming next
 
 These are planned or in progress. None of them is finished yet. Follow along, open an issue with ideas, or fork and
 try them yourself.
